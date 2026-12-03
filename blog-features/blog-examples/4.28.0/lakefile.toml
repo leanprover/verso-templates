@@ -3,7 +3,7 @@ name = "examples"
 [[require]]
 name = "subverso"
 git = "https://github.com/leanprover/subverso.git"
-rev = "f9c40d40521bc71f0c33bff422d085dd86d359bd"
+rev = "afe54f502fc65cbb8a970a5fc76b64d1ca5a4c7e"
 
 [[lean_lib]]
 name = "New"

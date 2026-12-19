@@ -4,7 +4,7 @@ defaultTargets = ["Zippers"]
 [[require]]
 name = "subverso"
 git = "https://github.com/leanprover/subverso"
-rev = "no-modules/c0ab2360a335e07b4946d70f641e9c23fbbf3ab0"
+rev = "no-modules/105f74f01594a79f852970de2385df88baff1236"
 
 [[lean_lib]]
 name = "Zippers"
